@@ -1,0 +1,15 @@
+<svg width="300" height="140" viewBox="0 0 300 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Wave pattern -->
+  <path d="M140 30 C140 30, 170 15, 200 30 C230 45, 260 30, 290 45" stroke="#00527C" stroke-width="15" fill="none" stroke-linecap="round"/>
+  <path d="M140 50 C140 50, 170 35, 200 50 C230 65, 260 50, 290 65" stroke="#00527C" stroke-width="15" fill="none" stroke-linecap="round"/>
+  <path d="M140 70 C140 70, 170 55, 200 70 C230 85, 260 70, 290 85" stroke="#00527C" stroke-width="15" fill="none" stroke-linecap="round"/>
+  
+  <!-- Yellow/Orange accents on waves -->
+  <path d="M260 30 C260 30, 275 22.5, 290 30" stroke="#F5A623" stroke-width="15" fill="none" stroke-linecap="round"/>
+  <path d="M260 50 C260 50, 275 42.5, 290 50" stroke="#F5A623" stroke-width="15" fill="none" stroke-linecap="round"/>
+  <path d="M260 70 C260 70, 275 62.5, 290 70" stroke="#F5A623" stroke-width="15" fill="none" stroke-linecap="round"/>
+  
+  <!-- Text -->
+  <text x="10" y="75" font-family="Arial, sans-serif" font-size="48" font-weight="bold" fill="#00527C">Omniflow</text>
+  <text x="10" y="110" font-family="Arial, sans-serif" font-size="24" fill="#00527C" letter-spacing="2">Technologies LLP</text>
+</svg>

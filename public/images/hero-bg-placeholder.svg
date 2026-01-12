@@ -1,0 +1,42 @@
+<!-- Placeholder for hero background - represents an industrial plant -->
+<svg width="1920" height="800" viewBox="0 0 1920 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Industrial skyline silhouette -->
+  <rect width="1920" height="800" fill="#0a1929"/>
+  
+  <!-- Factory buildings -->
+  <rect x="100" y="500" width="200" height="300" fill="#1e3a52"/>
+  <rect x="320" y="450" width="180" height="350" fill="#1e3a52"/>
+  <rect x="520" y="480" width="150" height="320" fill="#1e3a52"/>
+  <rect x="700" y="420" width="220" height="380" fill="#1e3a52"/>
+  <rect x="950" y="460" width="160" height="340" fill="#1e3a52"/>
+  <rect x="1140" y="490" width="190" height="310" fill="#1e3a52"/>
+  <rect x="1360" y="440" width="200" height="360" fill="#1e3a52"/>
+  <rect x="1590" y="470" width="180" height="330" fill="#1e3a52"/>
+  
+  <!-- Smoke stacks -->
+  <rect x="180" y="350" width="40" height="150" fill="#2d4a62"/>
+  <rect x="600" y="280" width="35" height="140" fill="#2d4a62"/>
+  <rect x="850" y="320" width="38" height="140" fill="#2d4a62"/>
+  <rect x="1200" y="340" width="36" height="150" fill="#2d4a62"/>
+  <rect x="1500" y="300" width="40" height="140" fill="#2d4a62"/>
+  
+  <!-- Smoke effects -->
+  <ellipse cx="200" cy="330" rx="50" ry="40" fill="#334e68" opacity="0.3"/>
+  <ellipse cx="620" cy="260" rx="45" ry="35" fill="#334e68" opacity="0.3"/>
+  <ellipse cx="870" cy="300" rx="48" ry="38" fill="#334e68" opacity="0.3"/>
+  
+  <!-- Windows lights -->
+  <rect x="120" y="530" width="15" height="20" fill="#ffd700" opacity="0.6"/>
+  <rect x="145" y="530" width="15" height="20" fill="#ffd700" opacity="0.6"/>
+  <rect x="170" y="530" width="15" height="20" fill="#ffd700" opacity="0.6"/>
+  <rect x="120" y="570" width="15" height="20" fill="#ffd700" opacity="0.6"/>
+  <rect x="145" y="570" width="15" height="20" fill="#ffd700" opacity="0.6"/>
+  
+  <rect x="350" y="480" width="15" height="20" fill="#ffd700" opacity="0.6"/>
+  <rect x="375" y="480" width="15" height="20" fill="#ffd700" opacity="0.6"/>
+  <rect x="400" y="480" width="15" height="20" fill="#ffd700" opacity="0.6"/>
+  
+  <rect x="740" y="450" width="15" height="20" fill="#ffd700" opacity="0.6"/>
+  <rect x="765" y="450" width="15" height="20" fill="#ffd700" opacity="0.6"/>
+  <rect x="790" y="450" width="15" height="20" fill="#ffd700" opacity="0.6"/>
+</svg>

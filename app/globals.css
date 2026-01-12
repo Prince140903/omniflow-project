@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-industrial-gray-300;
+  }
+
+  body {
+    @apply bg-white text-industrial-gray-900 antialiased;
+  }
+}
+
+@layer utilities {
+  .section-padding {
+    @apply py-12 md:py-16;
+  }
+
+  .hero-padding {
+    @apply py-16 md:py-20;
+  }
+
+  .container-wide {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+}
