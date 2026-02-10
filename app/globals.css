@@ -28,4 +28,30 @@
   .text-balance {
     text-wrap: balance;
   }
+
+  .scroll-mt-header {
+    scroll-margin-top: 100px;
+  }
+}
+
+@layer components {
+  .prose-industrial h2 {
+    @apply text-2xl font-bold text-primary-900 mt-8 mb-4;
+  }
+
+  .prose-industrial h3 {
+    @apply text-xl font-semibold text-primary-900 mt-6 mb-3;
+  }
+
+  .prose-industrial p {
+    @apply text-base text-industrial-gray-700 leading-relaxed mb-4;
+  }
+
+  .prose-industrial ul {
+    @apply list-disc pl-6 space-y-2 text-industrial-gray-700 mb-4;
+  }
+
+  .prose-industrial li {
+    @apply text-base leading-relaxed;
+  }
 }
