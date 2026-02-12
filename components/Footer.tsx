@@ -12,7 +12,7 @@ export default function Footer() {
           <div className="lg:col-span-2">
             <div className="mb-4">
               <Image
-                src="/images/omiflow_logo.png"
+                src="/images/Omniflow_logo.png"
                 alt="Omniflow Technologies"
                 width={200}
                 height={70}

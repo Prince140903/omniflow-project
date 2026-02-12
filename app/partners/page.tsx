@@ -20,7 +20,7 @@ export default function PartnersPage() {
       />
 
       {/* Partner Quick Navigation */}
-      <section className="bg-white border-b border-industrial-gray-200 sticky top-[80px] z-40">
+      <section className="bg-white border-b border-industrial-gray-200 sticky top-[64px] z-40">
         <div className="container-wide">
           <div className="flex items-center gap-2 py-3 overflow-x-auto">
             <span className="text-sm font-medium text-industrial-gray-500 flex-shrink-0">

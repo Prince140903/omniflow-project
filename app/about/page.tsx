@@ -9,7 +9,7 @@ import CTASection from "@/components/CTASection";
 export const metadata: Metadata = {
   title: "About Us - Omniflow Technologies",
   description:
-    "Learn about Omniflow Technologies - 25+ years of experience in industrial pump solutions. Established 2020, serving Mumbai and Maharashtra.",
+    "Learn about Omniflow Technologies - 5+ years of experience in industrial pump solutions. Established 2020, serving Mumbai and Maharashtra.",
 };
 
 export default function AboutPage() {
@@ -17,7 +17,7 @@ export default function AboutPage() {
     <main>
       <PageBanner
         title="About Us"
-        subtitle="25+ years of industrial expertise powering sustainable solutions"
+        subtitle="5+ years of industrial expertise powering sustainable solutions"
         breadcrumbs={[{ label: "About Us" }]}
       />
 
@@ -31,7 +31,7 @@ export default function AboutPage() {
                 At Omniflow, our passion is to explore energy saving, water
                 saving and space saving opportunities in the industry, thus
                 reducing the footprint on the earth. Though established in 2020,
-                the team here has a vast experience of more than 25 years in the
+                the team here has a vast experience of more than 5 years in the
                 industrial market.
               </p>
               <p className="text-base text-industrial-gray-700 leading-relaxed mb-4">
@@ -154,7 +154,7 @@ export default function AboutPage() {
           <SectionHeading title="Key Facts" centered />
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4 max-w-5xl mx-auto">
             <StatBlock label="Established" value="March 2020" />
-            <StatBlock label="Experience" value="25+ Years" />
+            <StatBlock label="Experience" value="5+ Years" />
             <StatBlock label="Certifications" value="FM/UL Certified" />
             <StatBlock label="Location" value="Mumbai, India" />
             <StatBlock label="Clients" value="60+ Major" />
@@ -168,13 +168,13 @@ export default function AboutPage() {
         <div className="container-wide">
           <SectionHeading
             title="Why Choose Omniflow"
-            subtitle="25+ years of team experience delivering energy-saving, water-saving solutions with immediate ROI."
+            subtitle="5+ years of team experience delivering energy-saving, water-saving solutions with immediate ROI."
             light
           />
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {[
               {
-                title: "25+ Years Experience",
+                title: "5+ Years Experience",
                 description:
                   "Vast industrial market experience since 1995, company established 2020",
               },
