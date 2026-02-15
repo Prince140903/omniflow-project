@@ -70,9 +70,9 @@ export const productCategories: ProductCategory[] = [
     ],
   },
   {
-    title: "Water Filtration & Treatment",
+    title: "Water Filtration & Energy Solutions",
     description:
-      "Automatic self-cleaning filters (screen & disc type) with more than 95% water savings. Membrane and micro filtration solutions for industrial water treatment applications.",
+      "Automatic self-cleaning filters (screen & disc type) with more than 95% water savings. Membrane and micro filtration solutions for industrial energy solutions applications.",
     partner: "Omniflow",
     partnerSlug: "",
     items: [

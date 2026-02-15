@@ -67,6 +67,7 @@ export default function ProjectsPage() {
               <ProjectCard
                 key={index}
                 client={project.client}
+                logo={project.logo}
                 location={project.location}
                 scope={project.scope}
                 industry={project.industry}

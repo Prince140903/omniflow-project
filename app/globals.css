@@ -102,3 +102,19 @@
 .animate-fade-in-up-delay-2 {
   animation: fadeInUp 0.8s ease-out 0.3s both;
 }
+
+/* Gentle bounce for scroll indicator */
+@keyframes bounceGentle {
+  0%, 100% {
+    transform: translateY(0);
+    opacity: 0.6;
+  }
+  50% {
+    transform: translateY(6px);
+    opacity: 1;
+  }
+}
+
+.animate-bounce-gentle {
+  animation: bounceGentle 2s ease-in-out infinite;
+}

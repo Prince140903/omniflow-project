@@ -26,7 +26,7 @@ export default function ContactPage() {
                 Get In Touch
               </h2>
               <p className="text-base text-industrial-gray-700 mb-8 leading-relaxed">
-                Contact our team to discuss your pump and water treatment
+                Contact our team to discuss your pump and energy solutions
                 requirements. We provide comprehensive consultation and custom
                 solutions for your specific needs.
               </p>

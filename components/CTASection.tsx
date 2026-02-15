@@ -9,7 +9,7 @@ interface CTASectionProps {
 
 export default function CTASection({
   title = "Ready to Optimize Your Operations?",
-  subtitle = "Contact our team to discuss your pump and water treatment requirements. We provide comprehensive consultation and custom solutions tailored to your needs.",
+  subtitle = "Contact our team to discuss your pump and energy solutions requirements. We provide comprehensive consultation and custom solutions tailored to your needs.",
   primaryAction = { label: "Contact Us", href: "/contact/" },
   secondaryAction,
 }: CTASectionProps) {

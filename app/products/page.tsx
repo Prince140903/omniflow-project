@@ -18,7 +18,7 @@ export default function ProductsPage() {
     <main>
       <PageBanner
         title="Products & Solutions"
-        subtitle="Comprehensive pump systems and water treatment solutions from world-class manufacturers"
+        subtitle="Comprehensive pump systems and Energy solutions from world-class manufacturers"
         breadcrumbs={[{ label: "Products" }]}
       />
 
@@ -112,7 +112,7 @@ export default function ProductsPage() {
         <div className="container-wide">
           <SectionHeading
             title="Additional Solutions"
-            subtitle="Beyond our partner products, we provide comprehensive water treatment and plant management solutions."
+            subtitle="Beyond our partner products, we provide comprehensive energy solutions and plant management solutions."
             light
           />
 
@@ -124,7 +124,7 @@ export default function ProductsPage() {
               <p className="text-sm text-primary-100 leading-relaxed">
                 Automatic self-cleaning filters (screen & disc type) with more
                 than 95% water savings. Membrane and micro filtration solutions
-                for industrial water treatment.
+                for industrial energy solutions.
               </p>
             </div>
             <div className="bg-primary-800/50 backdrop-blur-sm border border-primary-700 p-6 rounded">
@@ -153,7 +153,7 @@ export default function ProductsPage() {
 
       <CTASection
         title="Need Help Choosing the Right Product?"
-        subtitle="Our team of experienced engineers can help you select the optimal pump and water treatment solution for your specific requirements."
+        subtitle="Our team of experienced engineers can help you select the optimal pump and energy solution for your specific requirements."
       />
     </main>
   );

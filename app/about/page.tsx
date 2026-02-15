@@ -109,7 +109,7 @@ export default function AboutPage() {
               <p className="text-base text-industrial-gray-700 leading-relaxed">
                 To explore energy saving, water saving and space saving
                 opportunities in the industry, thus reducing the footprint on
-                the earth through innovative pump and water treatment solutions.
+                the earth through innovative pump and Energy solutions.
               </p>
             </div>
             <div className="bg-white border border-primary-200 p-8 rounded-lg">

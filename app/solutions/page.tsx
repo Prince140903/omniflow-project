@@ -23,7 +23,7 @@ export default function SolutionsPage() {
         <div className="container-wide">
           <SectionHeading
             title="What We Offer"
-            subtitle="From consultation to after-sales support, we provide end-to-end solutions for your pump and water treatment needs."
+            subtitle="From consultation to after-sales support, we provide end-to-end solutions for your pump and energy solutions needs."
           />
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -49,7 +49,7 @@ export default function SolutionsPage() {
               </h3>
               <p className="text-base text-industrial-gray-700 leading-relaxed mb-4">
                 Our experienced team provides expert consultation to help you
-                select the right pump and water treatment solutions for your
+                select the right pump and Energy solutions for your
                 specific requirements.
               </p>
               <ul className="space-y-2">

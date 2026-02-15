@@ -10,7 +10,8 @@ export default function Home() {
   return (
     <main>
       {/* Hero Section */}
-      <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
+      <section className="relative h-screen -mt-24 flex flex-col overflow-hidden">
+        {/* Video Background */}
         <div className="absolute inset-0">
           <video
             autoPlay
@@ -21,32 +22,24 @@ export default function Home() {
             className="absolute inset-0 w-full h-full object-cover"
           >
             <source
-              src="https://armstronginternational.in/wp-content/uploads/arm-header.mp4"
+              src="/videos/videoplayback.mp4"
               type="video/mp4"
             />
           </video>
-          <div className="absolute inset-0 bg-gradient-to-r from-primary-900/25 via-primary-900/20 to-primary-900/25"></div>
+          {/* Subtle vignette - heavier at bottom for CTA contrast */}
+          <div className="absolute inset-0 bg-gradient-to-t from-primary-900/80 via-transparent to-primary-900/20"></div>
         </div>
 
-        <div className="container-wide relative z-10 py-24 md:py-32">
-          <div className="max-w-4xl">
-            <h1 className="animate-fade-in-up text-4xl md:text-6xl lg:text-7xl font-bold mb-6 leading-tight text-white">
-              Transforming Industrial
-              <br />
-              Challenges Into Real-World
-              <br />
-              Solutions
-            </h1>
-            <p className="animate-fade-in-up-delay-1 text-lg md:text-xl text-primary-100 mb-10 leading-relaxed max-w-2xl">
-              Discover cutting-edge pump and water treatment solutions designed
-              to enhance sustainability and drive industry growth, ensuring a
-              healthier world for generations to come.
-            </p>
+        {/* Spacer to push content to bottom */}
+        <div className="flex-1" />
 
-            <div className="animate-fade-in-up-delay-2 flex flex-wrap gap-4">
+        {/* Bottom CTA area */}
+        <div className="relative z-10 pb-20 md:pb-24">
+          <div className="container-wide">
+            <div className="animate-fade-in-up-delay-1 flex flex-wrap gap-4 justify-center">
               <Link
                 href="/contact/"
-                className="inline-flex items-center gap-2 bg-accent-yellow hover:bg-accent-yellow/90 text-primary-900 font-semibold px-8 py-4 rounded transition-all hover:scale-105"
+                className="inline-flex items-center gap-2 bg-accent-yellow hover:bg-accent-yellow/90 text-primary-900 font-semibold px-8 py-4 rounded transition-all hover:scale-105 shadow-lg"
               >
                 Get in Touch
                 <svg
@@ -65,11 +58,34 @@ export default function Home() {
               </Link>
               <Link
                 href="/products/"
-                className="inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 backdrop-blur-sm text-white font-semibold px-8 py-4 rounded border border-white/30 transition-all hover:scale-105"
+                className="inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 backdrop-blur-md text-white font-semibold px-8 py-4 rounded border border-white/30 transition-all hover:scale-105 shadow-lg"
               >
                 Explore Products
+                <svg
+                  className="w-5 h-5"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                >
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    strokeWidth={2}
+                    d="M9 5l7 7-7 7"
+                  />
+                </svg>
               </Link>
             </div>
+          </div>
+        </div>
+
+        {/* Scroll indicator */}
+        <div className="absolute bottom-6 left-1/2 -translate-x-1/2 z-10 animate-bounce-gentle">
+          <div className="flex flex-col items-center gap-1 text-white/60">
+            <span className="text-xs tracking-widest uppercase">Scroll</span>
+            <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
+            </svg>
           </div>
         </div>
       </section>
@@ -87,7 +103,7 @@ export default function Home() {
                   At Omniflow, our passion is to explore energy saving, water
                   saving and space saving opportunities in the industry, thus
                   reducing the footprint on the earth. Though established in 2020,
-                  the team here has a vast experience of more than 25 years in the
+                  the team here has a vast experience of more than 5 years in the
                   industrial market.
                 </p>
                 <p className="text-base text-industrial-gray-700 leading-relaxed mb-6">
@@ -99,7 +115,7 @@ export default function Home() {
 
                 <div className="grid grid-cols-2 gap-4 mb-6">
                   <StatBlock label="Established" value="March 2020" />
-                  <StatBlock label="Experience" value="25+ Years" />
+                  <StatBlock label="Experience" value="5+ Years" />
                   <StatBlock label="Certifications" value="FM/UL Certified" />
                   <StatBlock label="Location" value="Mumbai, India" />
                 </div>
@@ -142,7 +158,7 @@ export default function Home() {
                   <p className="text-sm text-industrial-gray-700 leading-relaxed">
                     To explore energy saving, water saving and space saving
                     opportunities in the industry, thus reducing the footprint on
-                    the earth through innovative pump and water treatment
+                    the earth through innovative pump and energy
                     solutions.
                   </p>
                 </div>
@@ -163,7 +179,7 @@ export default function Home() {
                 </h2>
                 <p className="text-base text-industrial-gray-700 max-w-3xl">
                   Authorized distributor for leading global manufacturers,
-                  providing comprehensive pump systems and water treatment
+                  providing comprehensive pump systems and energy
                   solutions.
                 </p>
               </div>
@@ -381,7 +397,7 @@ export default function Home() {
             <div className="mb-12">
               <h2 className="text-3xl font-bold mb-4">Why Choose Omniflow</h2>
               <p className="text-base text-primary-100 max-w-3xl">
-                25+ years of team experience delivering energy-saving,
+                5+ years of team experience delivering energy-saving,
                 water-saving solutions with immediate ROI.
               </p>
             </div>
@@ -390,7 +406,7 @@ export default function Home() {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {[
               {
-                title: "25+ Years Experience",
+                title: "5+ Years Experience",
                 description:
                   "Vast industrial market experience since 1995, company established 2020",
               },
