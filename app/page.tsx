@@ -5,14 +5,15 @@ import CTASection from "@/components/CTASection";
 import StatBlock from "@/components/StatBlock";
 import EnquireButton from "@/components/EnquireButton";
 import ScrollReveal from "@/components/ScrollReveal";
+import HeroSlideshow from "@/components/HeroSlideshow";
 
 export default function Home() {
   return (
     <main>
       {/* Hero Section */}
       <section className="relative h-screen -mt-24 flex flex-col overflow-hidden">
-        {/* Video Background */}
-        <div className="absolute inset-0">
+        {/* Video Background - Desktop Only */}
+        <div className="absolute inset-0 hidden lg:block">
           <video
             autoPlay
             loop
@@ -29,6 +30,9 @@ export default function Home() {
           {/* Subtle vignette - heavier at bottom for CTA contrast */}
           <div className="absolute inset-0 bg-gradient-to-t from-primary-900/80 via-transparent to-primary-900/20"></div>
         </div>
+
+        {/* Image Slideshow - Mobile & Tablet Only */}
+        <HeroSlideshow />
 
         {/* Spacer to push content to bottom */}
         <div className="flex-1" />
@@ -219,6 +223,7 @@ export default function Home() {
                           width={300}
                           height={225}
                           className="w-full h-full object-contain group-hover:scale-105 transition-transform"
+                          style={{ width: 'auto', height: 'auto' }}
                         />
                       </div>
                     </Link>

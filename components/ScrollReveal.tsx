@@ -9,6 +9,33 @@ interface ScrollRevealProps {
   direction?: "up" | "left" | "right";
 }
 
+// Shared observer instance
+let sharedObserver: IntersectionObserver | null = null;
+const observedElements = new Map<Element, () => void>();
+
+function getObserver() {
+  if (typeof window === "undefined") return null;
+  
+  if (!sharedObserver) {
+    sharedObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            const callback = observedElements.get(entry.target);
+            if (callback) {
+              callback();
+              sharedObserver?.unobserve(entry.target);
+              observedElements.delete(entry.target);
+            }
+          }
+        });
+      },
+      { threshold: 0.1, rootMargin: "0px 0px -40px 0px" }
+    );
+  }
+  return sharedObserver;
+}
+
 export default function ScrollReveal({
   children,
   className = "",
@@ -21,24 +48,31 @@ export default function ScrollReveal({
     const el = ref.current;
     if (!el) return;
 
+    // Check if already visible
     const rect = el.getBoundingClientRect();
     if (rect.top < window.innerHeight && rect.bottom > 0) {
-      el.classList.add("revealed");
+      requestAnimationFrame(() => {
+        el.classList.add("revealed");
+      });
       return;
     }
 
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting) {
-          el.classList.add("revealed");
-          observer.unobserve(el);
-        }
-      },
-      { threshold: 0.1, rootMargin: "0px 0px -40px 0px" }
-    );
+    const observer = getObserver();
+    if (!observer) return;
 
+    const callback = () => {
+      requestAnimationFrame(() => {
+        el.classList.add("revealed");
+      });
+    };
+
+    observedElements.set(el, callback);
     observer.observe(el);
-    return () => observer.disconnect();
+
+    return () => {
+      observer.unobserve(el);
+      observedElements.delete(el);
+    };
   }, []);
 
   return (
