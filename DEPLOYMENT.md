@@ -81,6 +81,7 @@ RewriteRule ^(.+)$ $1.html [L]
 ### 5. Verify Deployment
 
 After uploading, visit your domain and check:
+
 - ✅ Homepage loads correctly
 - ✅ Navigation works between pages
 - ✅ Images display properly
@@ -91,6 +92,7 @@ After uploading, visit your domain and check:
 ### 6. Performance Tips
 
 Your site is already optimized with:
+
 - ✅ Static export configured
 - ✅ Images unoptimized (required for static hosting)
 - ✅ Lazy loading for images
@@ -101,20 +103,25 @@ Your site is already optimized with:
 ### Troubleshooting
 
 **Issue: Pages return 404**
+
 - Solution: Check .htaccess configuration above
 
 **Issue: Images not loading**
+
 - Solution: Verify folder structure matches. Images should be in `images/` folder
 
 **Issue: Trailing slashes missing**
+
 - Solution: Next.js config has `trailingSlash: true`, ensure .htaccess redirects are working
 
 **Issue: Slow loading**
+
 - Solution: Enable Gzip compression via .htaccess (see above)
 
 ### Re-deployment
 
 Whenever you make changes:
+
 1. Run `npm run build`
 2. Delete old files from cPanel (except .htaccess)
 3. Upload new files from `out` folder

@@ -20,7 +20,9 @@ const isPngImage = (imagePath: string) => imagePath.endsWith(".png");
 
 export default function HeroSlideshow() {
   const [currentIndex, setCurrentIndex] = useState(0);
-  const [loadedImages, setLoadedImages] = useState<Set<number>>(new Set([0, 1]));
+  const [loadedImages, setLoadedImages] = useState<Set<number>>(
+    new Set([0, 1]),
+  );
 
   useEffect(() => {
     const interval = setInterval(() => {
@@ -45,18 +47,18 @@ export default function HeroSlideshow() {
   }, [loadedImages]);
 
   return (
-    <div className="absolute inset-0 lg:hidden" style={{ willChange: 'auto' }}>
+    <div className="absolute inset-0 lg:hidden" style={{ willChange: "auto" }}>
       {visibleIndices.map((index) => {
         const image = SLIDESHOW_IMAGES[index];
         const isVisible = index === currentIndex;
-        
+
         return (
           <div
             key={image}
             className={`absolute inset-0 transition-opacity duration-1000 ${
               isVisible ? "opacity-100" : "opacity-0"
             }`}
-            style={{ willChange: isVisible ? 'opacity' : 'auto' }}
+            style={{ willChange: isVisible ? "opacity" : "auto" }}
           >
             {isPngImage(image) && (
               <div className="absolute inset-0 bg-gradient-to-br from-primary-50 to-industrial-gray-100" />

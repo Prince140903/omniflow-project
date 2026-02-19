@@ -15,7 +15,7 @@ const observedElements = new Map<Element, () => void>();
 
 function getObserver() {
   if (typeof window === "undefined") return null;
-  
+
   if (!sharedObserver) {
     sharedObserver = new IntersectionObserver(
       (entries) => {
@@ -30,7 +30,7 @@ function getObserver() {
           }
         });
       },
-      { threshold: 0.1, rootMargin: "0px 0px -40px 0px" }
+      { threshold: 0.1, rootMargin: "0px 0px -40px 0px" },
     );
   }
   return sharedObserver;

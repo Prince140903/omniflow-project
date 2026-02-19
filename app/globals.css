@@ -59,7 +59,9 @@
 /* Scroll reveal animations */
 .scroll-reveal {
   opacity: 0;
-  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+  transition:
+    opacity 0.6s ease-out,
+    transform 0.6s ease-out;
   will-change: opacity, transform;
 }
 
@@ -107,7 +109,8 @@
 
 /* Gentle bounce for scroll indicator */
 @keyframes bounceGentle {
-  0%, 100% {
+  0%,
+  100% {
     transform: translateY(0);
     opacity: 0.6;
   }
@@ -122,7 +125,8 @@
 }
 
 /* Performance optimizations */
-img, video {
+img,
+video {
   content-visibility: auto;
 }
 

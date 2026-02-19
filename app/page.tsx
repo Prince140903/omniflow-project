@@ -22,10 +22,7 @@ export default function Home() {
             preload="metadata"
             className="absolute inset-0 w-full h-full object-cover"
           >
-            <source
-              src="/videos/videoplayback.mp4"
-              type="video/mp4"
-            />
+            <source src="/videos/videoplayback.mp4" type="video/mp4" />
           </video>
           {/* Subtle vignette - heavier at bottom for CTA contrast */}
           <div className="absolute inset-0 bg-gradient-to-t from-primary-900/80 via-transparent to-primary-900/20"></div>
@@ -87,8 +84,18 @@ export default function Home() {
         <div className="absolute bottom-6 left-1/2 -translate-x-1/2 z-10 animate-bounce-gentle">
           <div className="flex flex-col items-center gap-1 text-white/60">
             <span className="text-xs tracking-widest uppercase">Scroll</span>
-            <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
+            <svg
+              className="w-5 h-5"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                strokeWidth={2}
+                d="M19 9l-7 7-7-7"
+              />
             </svg>
           </div>
         </div>
@@ -106,14 +113,14 @@ export default function Home() {
                 <p className="text-base text-industrial-gray-700 leading-relaxed mb-4">
                   At Omniflow, our passion is to explore energy saving, water
                   saving and space saving opportunities in the industry, thus
-                  reducing the footprint on the earth. Though established in 2020,
-                  the team here has a vast experience of more than 5 years in the
-                  industrial market.
+                  reducing the footprint on the earth. Though established in
+                  2020, the team here has a vast experience of more than 5 years
+                  in the industrial market.
                 </p>
                 <p className="text-base text-industrial-gray-700 leading-relaxed mb-6">
                   We are authorized distributors for Armstrong Pumps, LEO Pumps,
-                  and March Pumpen. To cater to our clients faster, we have set up
-                  a strong service team and keep stock of critical spares for
+                  and March Pumpen. To cater to our clients faster, we have set
+                  up a strong service team and keep stock of critical spares for
                   faster service.
                 </p>
 
@@ -158,12 +165,13 @@ export default function Home() {
                   />
                 </div>
                 <div className="bg-primary-50 border border-primary-200 p-6 rounded-lg">
-                  <h3 className="font-bold text-primary-900 mb-3">Our Mission</h3>
+                  <h3 className="font-bold text-primary-900 mb-3">
+                    Our Mission
+                  </h3>
                   <p className="text-sm text-industrial-gray-700 leading-relaxed">
                     To explore energy saving, water saving and space saving
-                    opportunities in the industry, thus reducing the footprint on
-                    the earth through innovative pump and energy
-                    solutions.
+                    opportunities in the industry, thus reducing the footprint
+                    on the earth through innovative pump and energy solutions.
                   </p>
                 </div>
               </div>
@@ -183,8 +191,7 @@ export default function Home() {
                 </h2>
                 <p className="text-base text-industrial-gray-700 max-w-3xl">
                   Authorized distributor for leading global manufacturers,
-                  providing comprehensive pump systems and energy
-                  solutions.
+                  providing comprehensive pump systems and energy solutions.
                 </p>
               </div>
               <Link
@@ -223,7 +230,7 @@ export default function Home() {
                           width={300}
                           height={225}
                           className="w-full h-full object-contain group-hover:scale-105 transition-transform"
-                          style={{ width: 'auto', height: 'auto' }}
+                          style={{ width: "auto", height: "auto" }}
                         />
                       </div>
                     </Link>
