@@ -28,27 +28,19 @@ export default function ProjectsPage() {
               <p className="text-3xl font-bold text-accent-yellow">
                 {projects.length}+
               </p>
-              <p className="text-sm text-primary-200 mt-1">
-                Major Projects
-              </p>
+              <p className="text-sm text-primary-200 mt-1">Major Projects</p>
             </div>
             <div>
               <p className="text-3xl font-bold text-accent-yellow">7+</p>
-              <p className="text-sm text-primary-200 mt-1">
-                Industries Served
-              </p>
+              <p className="text-sm text-primary-200 mt-1">Industries Served</p>
             </div>
             <div>
               <p className="text-3xl font-bold text-accent-yellow">25+</p>
-              <p className="text-sm text-primary-200 mt-1">
-                Years Experience
-              </p>
+              <p className="text-sm text-primary-200 mt-1">Years Experience</p>
             </div>
             <div>
               <p className="text-3xl font-bold text-accent-yellow">100+</p>
-              <p className="text-sm text-primary-200 mt-1">
-                Satisfied Clients
-              </p>
+              <p className="text-sm text-primary-200 mt-1">Satisfied Clients</p>
             </div>
           </div>
         </div>
