@@ -5,7 +5,7 @@ import SectionHeading from "@/components/SectionHeading";
 import IndustryCard from "@/components/IndustryCard";
 import CTASection from "@/components/CTASection";
 import { industries } from "@/data/industries";
-import { clientLogos } from "@/data/projects";
+import { projects } from "@/data/projects";
 
 export const metadata: Metadata = {
   title: "Industries Served - Omniflow Technologies",
@@ -47,22 +47,22 @@ export default function IndustriesPage() {
           />
 
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 max-w-5xl mx-auto">
-            {clientLogos.map((client, index) => (
+            {projects.slice(0, 12).map((project, index) => (
               <div
                 key={index}
                 className="bg-white border border-industrial-gray-300 p-5 rounded flex flex-col items-center justify-center gap-3 hover:shadow-md hover:border-primary-500 transition-all"
               >
-                <div className="h-12 flex items-center justify-center">
+                <div className="h-12 w-full flex items-center justify-center">
                   <Image
-                    src={client.logo}
-                    alt={client.name}
+                    src={project.logo}
+                    alt={project.client}
                     width={120}
                     height={48}
-                    className="h-10 w-auto object-contain"
+                    className="max-h-12 max-w-full w-auto h-auto object-contain"
                   />
                 </div>
                 <p className="text-xs font-medium text-industrial-gray-600 text-center">
-                  {client.name}
+                  {project.client}
                 </p>
               </div>
             ))}
