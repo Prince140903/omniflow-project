@@ -1,14 +1,14 @@
 import type { Metadata } from "next";
 import PageBanner from "@/components/PageBanner";
 import SectionHeading from "@/components/SectionHeading";
-import ProjectCard from "@/components/ProjectCard";
+import ProjectGrid from "@/components/ProjectGrid";
 import CTASection from "@/components/CTASection";
 import { projects } from "@/data/projects";
 
 export const metadata: Metadata = {
   title: "Projects - Omniflow Technologies",
   description:
-    "Portfolio of completed industrial pump projects. Croda Chemicals, JSW, Cipla, BASF, and more across pharmaceutical, chemical, and steel industries.",
+    "Portfolio of 36+ completed industrial pump projects. Fine Organic, Hindustan Unilever, Lupin, JSW, Reliance, and more across pharmaceutical, chemical, and industrial sectors.",
 };
 
 export default function ProjectsPage() {
@@ -33,21 +33,21 @@ export default function ProjectsPage() {
               </p>
             </div>
             <div>
-              <p className="text-3xl font-bold text-accent-yellow">5+</p>
+              <p className="text-3xl font-bold text-accent-yellow">7+</p>
               <p className="text-sm text-primary-200 mt-1">
                 Industries Served
               </p>
             </div>
             <div>
-              <p className="text-3xl font-bold text-accent-yellow">6+</p>
+              <p className="text-3xl font-bold text-accent-yellow">25+</p>
               <p className="text-sm text-primary-200 mt-1">
-                Cities Covered
+                Years Experience
               </p>
             </div>
             <div>
-              <p className="text-3xl font-bold text-accent-yellow">60+</p>
+              <p className="text-3xl font-bold text-accent-yellow">100+</p>
               <p className="text-sm text-primary-200 mt-1">
-                Clients Served
+                Satisfied Clients
               </p>
             </div>
           </div>
@@ -59,21 +59,10 @@ export default function ProjectsPage() {
         <div className="container-wide">
           <SectionHeading
             title="Featured Projects"
-            subtitle="Our track record includes installations for leading companies across pharmaceutical, chemical, steel, healthcare, and hospitality sectors."
+            subtitle="Our track record includes installations for leading companies across pharmaceutical, chemical, steel, and commercial sectors."
           />
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {projects.map((project, index) => (
-              <ProjectCard
-                key={index}
-                client={project.client}
-                logo={project.logo}
-                location={project.location}
-                scope={project.scope}
-                industry={project.industry}
-              />
-            ))}
-          </div>
+          <ProjectGrid projects={projects} />
         </div>
       </section>
 

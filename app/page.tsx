@@ -114,7 +114,7 @@ export default function Home() {
                   At Omniflow, our passion is to explore energy saving, water
                   saving and space saving opportunities in the industry, thus
                   reducing the footprint on the earth. Though established in
-                  2020, the team here has a vast experience of more than 5 years
+                  2020, the team here has a vast experience of more than 25 years
                   in the industrial market.
                 </p>
                 <p className="text-base text-industrial-gray-700 leading-relaxed mb-6">

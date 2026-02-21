@@ -9,7 +9,7 @@ import CTASection from "@/components/CTASection";
 export const metadata: Metadata = {
   title: "About Us - Omniflow Technologies",
   description:
-    "Learn about Omniflow Technologies - 5+ years of experience in industrial pump solutions. Established 2020, serving Mumbai and Maharashtra.",
+    "Learn about Omniflow Technologies - 25+ years of experience in industrial pump solutions. Established 2020, serving Mumbai and Maharashtra.",
 };
 
 export default function AboutPage() {
@@ -17,7 +17,7 @@ export default function AboutPage() {
     <main>
       <PageBanner
         title="About Us"
-        subtitle="5+ years of industrial expertise powering sustainable solutions"
+        subtitle="25+ years of industrial expertise powering sustainable solutions"
         breadcrumbs={[{ label: "About Us" }]}
       />
 
@@ -31,7 +31,7 @@ export default function AboutPage() {
                 At Omniflow, our passion is to explore energy saving, water
                 saving and space saving opportunities in the industry, thus
                 reducing the footprint on the earth. Though established in 2020,
-                the team here has a vast experience of more than 5 years in the
+                the team here has a vast experience of more than 25 years in the
                 industrial market.
               </p>
               <p className="text-base text-industrial-gray-700 leading-relaxed mb-4">
