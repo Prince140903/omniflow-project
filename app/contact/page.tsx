@@ -120,25 +120,18 @@ export default function ContactPage() {
                 </div>
               </div>
 
-              {/* Map Placeholder */}
-              <div className="mt-8 bg-industrial-gray-200 rounded-lg p-8 text-center">
-                <svg
-                  className="w-12 h-12 text-industrial-gray-400 mx-auto mb-3"
-                  fill="none"
-                  viewBox="0 0 24 24"
-                  stroke="currentColor"
-                >
-                  <path
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    strokeWidth={2}
-                    d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7"
-                  />
-                </svg>
-                <p className="text-sm text-industrial-gray-500">
-                  235, Ecstasy Business Park, J.S.D. Road, Mulund (W), Mumbai
-                  400080
-                </p>
+              {/* Google Map */}
+              <div className="mt-8 rounded-lg overflow-hidden shadow-lg">
+                <iframe
+                  src="https://maps.google.com/maps?q=19.176332,72.959991&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                  width="100%"
+                  height="350"
+                  style={{ border: 0 }}
+                  allowFullScreen
+                  loading="lazy"
+                  referrerPolicy="no-referrer-when-downgrade"
+                  title="Omniflow Technologies Location"
+                ></iframe>
               </div>
             </div>
 
