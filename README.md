@@ -117,6 +117,13 @@ Adjust section padding in [globals.css](app/globals.css):
 - Safari (latest)
 - Mobile browsers (iOS Safari, Chrome Android)
 
+## Screenshot
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/3c655447-b190-4f13-a641-84ad131f0fdf" />
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/c8512a1e-043e-4d9e-94b2-70c5ab016c69" />
+
+
 ## License
 
 Private project - All rights reserved
