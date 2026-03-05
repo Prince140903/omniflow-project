@@ -35,7 +35,7 @@ export default function Header() {
 
   const renderNavItem = (
     item: (typeof mainNavigation)[number],
-    side: "left" | "right"
+    side: "left" | "right",
   ) => {
     if (item.children) {
       return (
@@ -141,7 +141,7 @@ export default function Header() {
                 +91 93242 65310
               </a>
               <a
-                href="mailto:info@omniflowtech.com"
+                href="/contact"
                 className="inline-flex items-center gap-1.5 hover:text-white transition-colors"
               >
                 <svg
@@ -281,9 +281,7 @@ export default function Header() {
                 item.children ? (
                   <div key={item.name}>
                     <button
-                      onClick={() =>
-                        setMobilePartnersOpen(!mobilePartnersOpen)
-                      }
+                      onClick={() => setMobilePartnersOpen(!mobilePartnersOpen)}
                       className={`w-full flex items-center justify-between px-4 py-2.5 text-sm font-medium rounded-md transition-colors ${
                         isActive(item.href)
                           ? "text-primary-600 bg-primary-50"
@@ -343,7 +341,7 @@ export default function Header() {
                   >
                     {item.name}
                   </Link>
-                )
+                ),
               )}
 
               <div className="mt-3 pt-3 border-t border-industrial-gray-100 px-4 space-y-2">
@@ -367,7 +365,7 @@ export default function Header() {
                   +91 93242 65310
                 </a>
                 <a
-                  href="mailto:info@omniflowtech.com"
+                  href="/contact"
                   className="flex items-center gap-2 text-sm text-industrial-gray-600 hover:text-primary-600"
                 >
                   <svg

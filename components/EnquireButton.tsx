@@ -14,13 +14,12 @@ export default function EnquireButton({
   variant = "primary",
 }: EnquireButtonProps) {
   const handleEnquire = () => {
-    const subject = encodeURIComponent(
-      `Enquiry for ${productName}`
-    );
-    const body = encodeURIComponent(
-      `Hi Omniflow Technologies,\n\nI am interested in the following product:\n\nProduct: ${productName}\nPartner: ${partnerName}\n\nPlease provide more details including pricing, availability, and specifications.\n\nRegards`
-    );
-    window.location.href = `mailto:info@omniflowtech.com?subject=${subject}&body=${body}`;
+    // Navigate to contact page with product information
+    const params = new URLSearchParams({
+      product: productName,
+      partner: partnerName,
+    });
+    window.location.href = `/contact?${params.toString()}`;
   };
 
   if (variant === "compact") {
