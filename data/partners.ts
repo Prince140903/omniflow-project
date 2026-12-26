@@ -228,21 +228,6 @@ export const partners: Partner[] = [
           "Low maintenance requirements",
         ],
       },
-      {
-        slug: "armstrong-vortex-meter",
-        name: "Armstrong Vortex Meter",
-        image: "/images/products/Int_7.jpg",
-        description:
-          "Precision vortex flow meter supporting HART, Modbus, BacNet, and analog outputs for seamless integration with existing building management and process control systems.",
-        features: [
-          "HART, Modbus, BacNet communication protocols",
-          "Analog output options",
-          "Seamless BMS integration",
-          "High precision measurement",
-          "Multiple steam types supported",
-          "Robust industrial design",
-        ],
-      },
     ],
   },
   {
